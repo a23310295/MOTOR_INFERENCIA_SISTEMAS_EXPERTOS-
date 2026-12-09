@@ -1,0 +1,7 @@
+# Dependencias para Interfaz de Voz (Voz -> Texto y Texto -> Voz)
+# La interfaz grafica (tkinter) y los motores logicos usan librerias estandar de Python.
+SpeechRecognition>=3.10.0
+pyttsx3>=2.90
+sounddevice>=0.5.0
+PyAudio>=0.2.14; python_version < "3.13"
+pywin32>=306; platform_system == "Windows"
